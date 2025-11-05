@@ -32,7 +32,7 @@ const ReplaceGlasses = () => {
           {glass&&<img
             src={glass.url}
             alt="glasses"
-            className="absolute top-[105px] left-1/2 w-[160px] -translate-x-1/2 opacity-80"
+            className="absolute top-[100px] left-1/2 w-[160px] -translate-x-1/2 opacity-80"
           />}
           <div className="absolute bottom-0 bg-amber-400/40 z-0">
             <h1 className="relative z-10 text-blue-600 text-2xl">{glass&&glass.name}</h1>
